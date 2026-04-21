@@ -47,7 +47,7 @@ The goal is to reduce decision fatigue, prevent outfit repetition, and promote s
 
 ## 🧠 Problem Statement
 
-People often struggle with deciding what to wear daily, leading to wasted time, repeated outfits, and inefficient use of their wardrobe. ClosetIQ solves this by providing a structured, intelligent system to manage clothes and plan outfits.
+People often struggle with deciding what to wear daily, leading to wasted time, repeated outfits, and inefficient use of their wardrobe. DripDeck solves this by providing a structured, intelligent system to manage clothes and plan outfits.
 
 ---
 
@@ -163,7 +163,7 @@ People often struggle with deciding what to wear daily, leading to wasted time, 
 
 ```bash
 git clone https://github.com/your-username/closetiq.git
-cd closetiq
+cd DripDeck
 ```
 
 ### 2. Install Dependencies

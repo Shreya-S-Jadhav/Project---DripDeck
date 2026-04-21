@@ -51,7 +51,7 @@ export default function Navbar() {
               <span className="text-xl">👗</span>
             </div>
             <h1 className="text-2xl font-black bg-gradient-to-r from-primary-600 to-accent-500 bg-clip-text text-transparent tracking-tighter">
-              OUTFIT
+              DripDeck
             </h1>
           </Link>
         </div>
